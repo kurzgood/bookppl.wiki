@@ -1,0 +1,68 @@
+# Book PPL API
+
+
+
+## Request
+	<?xml version="1.0"?>
+	<library>
+		<book uuid="bk101">
+			<desc><![CDATA[Gambardella, Matthew]]></author>
+			<title><![CDATA[XML Developer's Guide]]></title>
+			<genre><![CDATA[Computer]]></genre>
+			<publish_date>2000-10-01</publish_date>
+			<description><![CDATA[An in-depth look at creating applications with XML.]]></description>
+		</book>
+		<book uuid="bk102">
+			<author><![CDATA[Ralls, Kim]]></author>
+			<title><![CDATA[Midnight Rain]]></title>
+			<genre><![CDATA[Fantasy]]></genre>
+			<publish_date>2000-12-16</publish_date>
+			<description><![CDATA[A former architect battles corporate zombies, an evil sorceress, and her own childhood to become queen of the world.]]></description>
+		</book>
+		<book uuid="bk103">
+			<author><![CDATA[Corets, Eva]]></author>
+			<title><![CDATA[Maeve Ascendant]]></title>
+         <genre><![CDATA[Fantasy]]></genre>
+         <publish_date>2000-11-17</publish_date>
+         <description><![CDATA[After the collapse of a nanotechnology society in England, the young survivors lay the foundation for a new society.]]></description>
+      </book>
+      <book uuid="bk104">
+         <author><![CDATA[Corets, Eva]]></author>
+         <title><![CDATA[Oberon's Legacy]]></title>
+         <genre><![CDATA[Fantasy]]></genre>
+         <publish_date>2001-03-10</publish_date>
+         <description><![CDATA[In post-apocalypse England, the mysterious agent known only as Oberon helps to create a new life for the inhabitants of London. Sequel to Maeve Ascendant.]]></description>
+      </book>
+      <book uuid="bk105">
+         <author><![CDATA[Corets, Eva]]></author>
+         <title><![CDATA[The Sundered Grail]]></title>
+         <genre><![CDATA[Fantasy]]></genre>
+         <publish_date>2001-09-10</publish_date>
+         <description><![CDATA[The two daughters of Maeve, half-sisters, battle one another for control of England. Sequel to Oberon's Legacy.]]></description>
+      </book>
+	</library>
+## Response
+	<?xml version="1.0"?>
+	<library>
+	   <book uuid="bk101">
+	      <keyword location="2">look</keyword>
+	      <keyword location="5">applications</keyword>
+	   </book>
+	   <book uuid="bk102">
+	      <keyword location="1">former</keyword>
+	      <keyword location="8">sorceress</keyword>
+	      <keyword location="18">world</keyword>
+	   </book>
+	   <book uuid="bk103">
+	      <keyword location="2">collapse</keyword>
+	      <keyword location="5">nanotechnology</keyword>
+	      <keyword location="18">society</keyword>
+	   </book>
+	   <book uuid="bk104">
+	      <keyword location="2">England</keyword>
+	      <keyword location="20">London</keyword>
+	   </book>
+	   <book uuid="bk105">
+	      <keyword location="6">battle</keyword>
+	   </book>
+	</library>
