@@ -41,6 +41,10 @@
          <description><![CDATA[The two daughters of Maeve, half-sisters, battle one another for control of England. Sequel to Oberon's Legacy.]]></description>
       </book>
 	</library>
+* *uuid가 전송할 컨텐츠의 key*
+* *description 내에 소설 문장을 넣어 전송*
+* *json 형태로도 전송 가능*
+
 ## Response
 	<?xml version="1.0"?>
 	<library>
@@ -66,3 +70,7 @@
 	      <keyword location="6">battle</keyword>
 	   </book>
 	</library>
+* *Async로 처리*
+* *요청받았던 uuid별로 결과값을 전송*
+* *location은 전체컨텐츠에서 공백문자로 분리된 위치 값*
+* *json 형태로도 전송 가능*
