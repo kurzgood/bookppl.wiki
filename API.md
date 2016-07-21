@@ -46,28 +46,67 @@
 * *json 형태로도 전송 가능*
 
 ## Response
-	<?xml version="1.0"?>
+<?xml version="1.0"?>
 	<library>
 	   <book uuid="bk101">
-	      <keyword location="2">look</keyword>
-	      <keyword location="5">applications</keyword>
+	      <keyword>
+	      	<location>2</location>
+	      	<category>action</category>
+	      	<word>look</word>
+	      </keyword>
+	      <keyword>
+	      	<location>5</location>
+	      	<category>object</category>
+	      	<word>applications</word>
+	      </keyword>
 	   </book>
 	   <book uuid="bk102">
-	      <keyword location="1">former</keyword>
-	      <keyword location="8">sorceress</keyword>
-	      <keyword location="18">world</keyword>
+	      <keyword>
+	      	<location>1</location>
+	      	<category>job</category>
+	      	<word>former</word>
+	      </keyword>
+	      <keyword>
+	      	<location>8</location>
+	      	<category>job</category>
+	      	<word>applications</word>
+	      </keyword>
+	      <keyword>
+	      	<location>18</location>
+	      	<category>location</category>
+	      	<word>world</word>
+	      </keyword>
 	   </book>
 	   <book uuid="bk103">
-	      <keyword location="2">collapse</keyword>
-	      <keyword location="5">nanotechnology</keyword>
-	      <keyword location="18">society</keyword>
+	      <keyword>
+	      	<location>1</location>
+	      	<category>status</category>
+	      	<word>collapse</word>
+	      </keyword>
+	      <keyword>
+	      	<location>8</location>
+	      	<category>technology</category>
+	      	<word>nanotechnology</word>
+	      </keyword>
 	   </book>
 	   <book uuid="bk104">
-	      <keyword location="2">England</keyword>
-	      <keyword location="20">London</keyword>
+	      <keyword>
+	      	<location>2</location>
+	      	<category>location</category>
+	      	<word>England</word>
+	      </keyword>
+	      <keyword>
+	      	<location>20</location>
+	      	<category>location</category>
+	      	<word>London</word>
+	      </keyword>
 	   </book>
 	   <book uuid="bk105">
-	      <keyword location="6">battle</keyword>
+	      <keyword>
+	      	<location>6</location>
+	      	<category>relation</category>
+	      	<word>battle</word>
+	      </keyword>
 	   </book>
 	</library>
 * *Async로 처리*
