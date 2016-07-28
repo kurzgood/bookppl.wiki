@@ -46,7 +46,7 @@
 * *json 형태로도 전송 가능*
 
 ## Response
-<?xml version="1.0"?>
+	<?xml version="1.0"?>
 	<library>
 	   <book uuid="bk101">
 	      <keyword>
