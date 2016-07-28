@@ -60,6 +60,54 @@
 	      	<word>applications</word>
 	      </keyword>
 	   </book>
+	   <book uuid="bk102">
+	      <keyword>
+	      	<location>1</location>
+	      	<category>job</category>
+	      	<word>former</word>
+	      </keyword>
+	      <keyword>
+	      	<location>8</location>
+	      	<category>job</category>
+	      	<word>applications</word>
+	      </keyword>
+	      <keyword>
+	      	<location>18</location>
+	      	<category>location</category>
+	      	<word>world</word>
+	      </keyword>
+	   </book>
+	   <book uuid="bk103">
+	      <keyword>
+	      	<location>1</location>
+	      	<category>status</category>
+	      	<word>collapse</word>
+	      </keyword>
+	      <keyword>
+	      	<location>8</location>
+	      	<category>technology</category>
+	      	<word>nanotechnology</word>
+	      </keyword>
+	   </book>
+	   <book uuid="bk104">
+	      <keyword>
+	      	<location>2</location>
+	      	<category>location</category>
+	      	<word>England</word>
+	      </keyword>
+	      <keyword>
+	      	<location>20</location>
+	      	<category>location</category>
+	      	<word>London</word>
+	      </keyword>
+	   </book>
+	   <book uuid="bk105">
+	      <keyword>
+	      	<location>6</location>
+	      	<category>relation</category>
+	      	<word>battle</word>
+	      </keyword>
+	   </book>
 	</library>
 * *Async로 처리*
 * *요청받았던 uuid별로 결과값을 전송*
